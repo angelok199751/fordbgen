@@ -20,7 +20,7 @@ function addColumn(name = '', type = 'text') {
   div.innerHTML = `
     <input type="text" placeholder="Назва стовпця" value="${name}">
     <label><input type="radio" name="type${columns.length-1}" value="id" ${type==='id'?'checked':''}> ID</label>
-    <label><input type="radio" name="type${columns.length-1}" value="fio" ${type==='fio'?'checked':''}> ФІО</label>
+    <label><input type="radio" name="type${columns.length-1}" value="fio" ${type==='fio'?'checked':''}> ПIБ</label>
     <label><input type="radio" name="type${columns.length-1}" value="phone" ${type==='phone'?'checked':''}> Телефон</label>
     <label><input type="radio" name="type${columns.length-1}" value="email" ${type==='email'?'checked':''}> Email</label>
     <label><input type="radio" name="type${columns.length-1}" value="address" ${type==='address'?'checked':''}> Адреса</label>
