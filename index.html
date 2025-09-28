@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Генератор даних</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Генератор даних</h1>
+
+  <!-- Инструкция -->
+  <div class="instructions">
+    <p><strong>Як користуватися генератором:</strong></p>
+    <ul>
+      <li>Додайте колонки за допомогою кнопки "Додати стовпець".</li>
+      <li>Введіть назву колонки та оберіть тип даних.</li>
+      <li>Щоб видалити колонку, натисніть кнопку "Видалити" праворуч.</li>
+      <li>Виберіть кількість рядків за допомогою повзунка.</li>
+      <li>Натисніть "Сгенерувати", щоб створити таблицю.</li>
+      <li>Натисніть "Завантажити CSV", щоб отримати файл.</li>
+    </ul>
+  </div>
+
+  <div class="columns" id="columnsContainer"></div>
+  <button id="addColumnBtn">Додати стовпець</button>
+
+  <!-- Контейнер кнопок и слайдера -->
+  <div class="controls">
+    <div class="row-count-wrapper">
+  <label class="row-count-label">Кількість рядків:</label>
+  <span id="rowCountLabel">5</span>
+  <input type="range" id="rowCount" min="1" max="50" value="5" step="1">
+</div>
+    <button id="generateBtn">Сгенерувати</button>
+    <button id="downloadBtn">Завантажити CSV</button>
+  </div>
+
+  <div id="tableContainer"></div>
+
+  <!-- Котик -->
+  <div id="cat-container"></div>
+
+  <script src="script.js"></script>
+  <script src="cat.js"></script>
+</body>
+</html>
